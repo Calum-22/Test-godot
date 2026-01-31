@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://4pqund3nukl7"]
+
+[node name="Node2D" type="Node2D" unique_id=1305672662]
+
+[node name="Control" type="Control" parent="." unique_id=150792593]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=717446428]
+layout_mode = 0
+offset_right = 1157.0
+offset_bottom = 652.0
+mouse_filter = 2
+color = Color(0.94509804, 0.46666667, 0.28627452, 1)
